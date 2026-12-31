@@ -38,6 +38,8 @@ jni = "0.21"
 ndk-context = "0.1"
 
 [package.metadata.android]
+# Launcher icon mipmaps, rendered from icon/ic_launcher.svg by scripts/render-icons.sh.
+resources = "res"
 package = "com.kingsofalchemy.gblab"
 java_sources = "java"
 
@@ -50,6 +52,7 @@ path = "/home/shadowbroker/.android/gblab-release.keystore"
 keystore_password = "gblab-sideload"
 
 [package.metadata.android.application]
+icon = "@mipmap/ic_launcher"
 label = "GBLab"
 
 [[package.metadata.android.uses_permission]]

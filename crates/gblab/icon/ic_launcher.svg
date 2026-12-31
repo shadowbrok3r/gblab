@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a8f5a"/>
+      <stop offset="1" stop-color="#4d5c38"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="42" fill="url(#bg)"/>
+  <!-- Handheld body with the classic notched lower-right corner. -->
+  <path d="M46 26h100a10 10 0 0 1 10 10v104l-26 26H46a10 10 0 0 1-10-10V36a10 10 0 0 1 10-10z"
+        fill="#d8d8c8"/>
+  <!-- Dot-matrix screen with its darker bezel. -->
+  <rect x="56" y="42" width="80" height="66" rx="6" fill="#4a4a52"/>
+  <rect x="64" y="50" width="64" height="50" rx="3" fill="#9bbc3a"/>
+  <!-- D-pad and the two action buttons. -->
+  <path d="M62 128h12v-12h12v12h12v12H86v12H74v-12H62z" fill="#4a4a52"/>
+  <circle cx="126" cy="126" r="9" fill="#8e3b52"/>
+  <circle cx="146" cy="140" r="9" fill="#8e3b52"/>
+</svg>

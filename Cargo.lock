@@ -1016,15 +1016,15 @@ dependencies = [
 
 [[package]]
 name = "gb-core"
-version = "0.1.0"
+version = "0.1.2"
 
 [[package]]
 name = "gba-core"
-version = "0.1.0"
+version = "0.1.2"
 
 [[package]]
 name = "gblab"
-version = "0.1.0"
+version = "0.1.2"
 dependencies = [
  "android-activity",
  "android_logger",
@@ -1042,7 +1042,7 @@ dependencies = [
 
 [[package]]
 name = "gblab-desktop"
-version = "0.1.0"
+version = "0.1.2"
 dependencies = [
  "eframe",
  "env_logger",
